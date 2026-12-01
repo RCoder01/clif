@@ -144,7 +144,7 @@ impl UF2Block {
             target_addr: 0,
             payload_size,
             block_no: 0,
-            num_blocks: (len + payload_size - 1) / payload_size,
+            num_blocks: len.div_ceil(payload_size),
             file_size: len,
             data: [0; MAX_PAYLOAD_SIZE],
         }
