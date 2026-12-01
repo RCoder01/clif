@@ -29,7 +29,7 @@ macro_rules! families {
 pub static FAMILY_MAP: LazyLock<HashMap<u32, Family>> =
     LazyLock::new(|| FAMILIES.iter().map(|family| (family.id, *family)).collect());
 
-// https://github.com/microsoft/uf2/blob/master/utils/uf2families.json
+// https://github.com/microsoft/uf2/blob/276e07dab77286d1fbf689a739b66d07c7b3f236/utils/uf2families.json
 pub const FAMILIES: &'static [Family] = families![
     {
         "id": "0x16573617",
@@ -282,6 +282,11 @@ pub const FAMILIES: &'static [Family] = families![
         "description": "ESP32-H4"
     },
     {
+        "id": "0x3101f7c1",
+        "short_name": "ESP32S31",
+        "description": "ESP32-S31"
+    },
+    {
         "id": "0xde1270b7",
         "short_name": "BL602",
         "description": "Boufallo 602"
@@ -387,6 +392,11 @@ pub const FAMILIES: &'static [Family] = families![
         "description": "WCH CH32V2xx and CH32V3xx"
     },
     {
+        "id": "0x7b8c32a7",
+        "short_name": "CH32V4X7",
+        "description": "WCH CH32V407 and CH32V467"
+    },
+    {
         "id": "0x7be8976d",
         "short_name": "RA4M1",
         "description": "Renesas RA4M1"
@@ -410,5 +420,15 @@ pub const FAMILIES: &'static [Family] = families![
         "id": "0x91d3fd18",
         "short_name": "MAX78002",
         "description": "Analog Devices MAX78002"
+    },
+    {
+        "id": "0x7d7a66ef",
+        "short_name": "PY32F071-UVK5-V3",
+        "description": "Quansheng UV-K5 V3 amateur radio based on Puya Semiconductor PY32F071"
+    },
+    {
+        "id": "0xf4b47471",
+        "short_name": "Adaboot",
+        "description": "Adafruit maintained MCUboot+UF2 bootloader that manages board checks using extension tags"
     }
 ];
